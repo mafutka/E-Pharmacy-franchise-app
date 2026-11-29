@@ -1,12 +1,6 @@
 @use "../../styles/abstracts/variables" as v;
 
-.icon {
-    width: 28px;
-height: 28px;
-stroke-width: 1.50px;
-stroke: v.$black;
-fill: none;
-}
+
 .statistics {
   width: 100%;
   padding: 40px 48px;
@@ -18,70 +12,10 @@ fill: none;
   font-weight: 600;
 }
 
-.statsGrid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
 
-.statCard {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: flex-start;
 
-  min-width: 0;
-  min-height: 240px;
-  padding: 24px;
 
-  background-color: v.$white;
-  border: 2px solid v.$gray;
-  border-radius: 20px;
 
-  text-align: left;
-  font: inherit;
-  cursor: pointer;
-
-  transition: border-color 0.2s ease;
-}
-.statCard.selected {
-  border-color: v.$green;
-}
-
-.statLabel {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-
-  color: v.$light-gray;
-  font-size: 30px;
-  font-weight: 400;
-}
-
-.statIcon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  color: #202124;
-}
-
-.icon {
-  display: block;
-  width: 56px;
-  height: 56px;
-
-  fill: none;
-  stroke: currentColor;
-}
-
-.statValue {
-  margin: 0;
-  color: #202124;
-  font-size: 68px;
-  line-height: 1.1;
-  font-weight: 600;
-}
 
 .section {
   margin-top: 48px;

@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import type { StatisticsResponse } from "../../../../types/statistics"
-import scss from "../../Statistics.module.scss"
+import scss from "./StatsCard.module.scss"
 
 type StatsCardsProps = {
   data: Pick<
