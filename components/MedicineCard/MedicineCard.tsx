@@ -29,7 +29,6 @@ export default function MedicineCard({
           <img
             src={`${process.env.NEXT_PUBLIC_SERVER_URL}${product.image}`}
             alt={product.name}
-            width={100}
           />
         )}
         </div>

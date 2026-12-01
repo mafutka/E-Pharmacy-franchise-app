@@ -1,52 +1,68 @@
 @use "../../styles/abstracts/variables" as v;
 
 .medicineCard {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 8px;
 }
 .imgCard {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 20px;
-    border: 1.15px solid rgba(89, 177, 122, 0.6);
-    padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  border-radius: 20px;
+   flex-shrink: 0;
+   box-sizing: border-box;
+  border: 1.15px solid rgba(89, 177, 122, 0.6);
+  padding: 30px;
+}
+@media (min-width: 768px) {
+  .imgCard {
+    height: 260px;
+    padding: 14px 18px;
+  }
+}
+@media (min-width: 1440px) {
+  .imgCard {
+   height: 280px;
+  }
 }
 
 .imgCard img {
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
+    display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
 }
 .productInfo {
-    display: flex;
-    flex-direction: column;
-    padding: 20px;
-    border-radius: 20px;
-    background-color: v.$white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: v.$white;
 }
 
 .product {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
 }
 .category {
-    color: v.$dark-gray;
-    margin-bottom: 17px;
+  color: v.$dark-gray;
+  margin-bottom: 17px;
 }
 .cardButtons {
-    display: flex;
-    gap: 8px;
-    border-radius: 24px;
+  display: flex;
+  gap: 8px;
+  border-radius: 24px;
 }
 .cardBtn {
-    border-radius: 24px;
-    padding: 10px 25px;
+  border-radius: 24px;
+  padding: 10px 25px;
 }
 
 .allButtons {
-    display: flex;
-    justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
 }
