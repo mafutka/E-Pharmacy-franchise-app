@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation"
 import { getAllProducts } from "@/services/productApi"
 import { Product } from "@/types/shop"
 import MedicineCard from "@/components/MedicineCard/MedicineCard"
-import scss from "./page.module.scss"
+
 
 export default function MedicinePage() {
 
