@@ -27,6 +27,7 @@ export default function MedicinePage() {
   <MedicineCard
     key={p._id}
     product={p}
+    tab="all"
     onDetails={() => router.push(`/medicine/${p._id}`)}
   />
 ))}
