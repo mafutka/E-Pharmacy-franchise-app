@@ -14,8 +14,7 @@
   border-radius: 20px;
    flex-shrink: 0;
    box-sizing: border-box;
-  border: 1.15px solid rgba(89, 177, 122, 0.6);
-  padding: 30px;
+  border: 1.15px solid v.$border-green
 }
 @media (min-width: 768px) {
   .imgCard {
