@@ -25,7 +25,7 @@ fill: none;
   gap: 32px;
 
   background-color: v.$white;
-  border: 2px solid v.$gray;
+  border: 1px solid v.$light-gray;
   border-radius: 20px;
 
   text-align: left;
@@ -43,7 +43,7 @@ fill: none;
   align-items: center;
   gap: 24px;
 
-  color: v.$light-gray;
+  color: v.$gray;
   font-size: 30px;
   font-weight: 400;
 }
