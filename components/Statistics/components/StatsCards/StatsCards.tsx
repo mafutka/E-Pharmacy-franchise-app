@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useRouter } from "next/navigation"
 import type { StatisticsResponse } from "../../../../types/statistics"
 import scss from "./StatsCard.module.scss"
 
@@ -32,7 +32,7 @@ function StatIcon({
 }
 
 export default function StatsCards({ data }: StatsCardsProps) {
-  const [selectedStat, setSelectedStat] = useState<string | null>(null)
+  const router = useRouter()
 
   const stats = [
     {
@@ -40,18 +40,21 @@ export default function StatsCards({ data }: StatsCardsProps) {
       label: "All products",
       value: data.totalProducts,
       icon: "products",
+      path: "/medicine",
     },
     {
       id: "suppliers",
       label: "All suppliers",
       value: data.totalSuppliers,
       icon: "suppliers",
+      path: "/suppliers",
     },
     {
       id: "customers",
       label: "All customers",
       value: data.totalCustomers,
       icon: "customers",
+      path: "/customers",
     },
   ] as const
 
@@ -61,11 +64,8 @@ export default function StatsCards({ data }: StatsCardsProps) {
         <button
           key={stat.id}
           type="button"
-          className={`${scss.statCard} ${
-            selectedStat === stat.id ? scss.selected : ""
-          }`}
-          onClick={() => setSelectedStat(stat.id)}
-          aria-pressed={selectedStat === stat.id}
+          className={scss.statCard}
+          onClick={() => router.push(stat.path)}
         >
           <span className={scss.statLabel}>
             <span className={scss.statIcon}>
