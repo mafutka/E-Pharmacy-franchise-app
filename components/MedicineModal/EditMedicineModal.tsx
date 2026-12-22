@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react"
 import { updateProduct } from "@/services/productApi"
 import { Product } from "@/types/shop"
-import scss from "./AddMedicine.module.scss"
+import scss from "./EditMedicineModal.module.scss"
 
 type Props = {
   product: Product
