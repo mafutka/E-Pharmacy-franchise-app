@@ -1,5 +1,171 @@
-.overlay {}
-.modal {}
-.close {}
-.price {}
-.actions {}
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
+  overflow-y: auto;
+}
+
+.modal {
+  position: relative;
+
+  width: 100%;
+  max-width: 520px;
+  max-height: calc(100vh - 40px);
+
+  padding: 32px;
+  overflow-y: auto;
+
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+
+  h2 {
+    margin: 0 0 24px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+  }
+
+  > img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: 140px;
+    margin: 0 auto 20px;
+
+    object-fit: contain;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  input,
+  textarea,
+  select {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 14px;
+
+    border: 1px solid #d5d5d5;
+    border-radius: 10px;
+    font: inherit;
+    font-size: 14px;
+    outline: none;
+
+    &:focus {
+      border-color: #3b9b70;
+    }
+  }
+
+  textarea {
+    min-height: 90px;
+    resize: vertical;
+  }
+
+  input[type="file"] {
+    padding: 10px;
+    cursor: pointer;
+  }
+}
+
+.close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+  padding: 0;
+
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+
+  font-size: 26px;
+  cursor: pointer;
+
+  &:hover {
+    background: #f0f0f0;
+  }
+}
+
+.price {
+  &::-webkit-outer-spin-button,
+  &::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  -moz-appearance: textfield;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+
+  button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+
+    &:first-child {
+      background: #3b9b70;
+      color: #fff;
+
+      &:hover {
+        background: #32845f;
+      }
+
+      &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+      }
+    }
+
+    &:last-child {
+      background: #eeeeee;
+      color: #333;
+
+      &:hover {
+        background: #dedede;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .overlay {
+    padding: 12px;
+  }
+
+  .modal {
+    padding: 26px 18px;
+    max-height: calc(100vh - 24px);
+  }
+
+  .actions {
+    button {
+      flex: 1;
+      padding: 11px 10px;
+    }
+  }
+}
