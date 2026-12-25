@@ -1,3 +1,5 @@
+@use "../../styles/abstracts/variables" as v;
+
 .overlay {
   position: fixed;
   inset: 0;
@@ -7,8 +9,8 @@
   justify-content: center;
   align-items: center;
 
-  padding: 20px;
-  background: rgba(0, 0, 0, 0.55);
+  padding: 40px 20px;
+  background: v.$overlay;
   overflow-y: auto;
 }
 
@@ -16,15 +18,15 @@
   position: relative;
 
   width: 100%;
-  max-width: 520px;
+  max-width: 295px;
   max-height: calc(100vh - 40px);
 
-  padding: 32px;
+  padding: 40px 20px;
   overflow-y: auto;
 
-  background: #fff;
+  background: v.$background-color;
   border-radius: 20px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+ 
 
   h2 {
     margin: 0 0 24px;
