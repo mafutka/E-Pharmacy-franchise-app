@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react"
 import { updateProduct } from "@/services/productApi"
 import { Product } from "@/types/shop"
+import Input from "../Input/Input"
 import scss from "./EditMedicineModal.module.scss"
 
 type Props = {
@@ -106,85 +107,7 @@ export default function EditMedicineModal({
             alt={product.name}
           />
         )}
-
-        <form onSubmit={handleSubmit}>
-          <input
-            placeholder="Medicine Name"
-            value={name}
-            onChange={(e) =>
-              setName(e.target.value)
-            }
-            required
-          />
-
-          <div>
-            <input
-              className={scss.price}
-              placeholder="Price"
-              type="number"
-              min="0"
-              value={price}
-              onChange={(e) =>
-                setPrice(e.target.value)
-              }
-              required
-            />
-
-            <span>₴</span>
-          </div>
-
-          <textarea
-            placeholder="Description"
-            value={description}
-            onChange={(e) =>
-              setDescription(e.target.value)
-            }
-          />
-
-          <select
-            value={category}
-            onChange={(e) =>
-              setCategory(e.target.value)
-            }
-          >
-            <option value="">
-              Select category
-            </option>
-
-            <option value="painkiller">
-              Painkiller
-            </option>
-
-            <option value="antibiotic">
-              Antibiotic
-            </option>
-
-            <option value="vitamins">
-              Vitamins
-            </option>
-          </select>
-
-          <input
-            placeholder="Brand"
-            value={brand}
-            onChange={(e) =>
-              setBrand(e.target.value)
-            }
-            required
-          />
-
-          <input
-            placeholder="Stock"
-            type="number"
-            min="0"
-            value={stock}
-            onChange={(e) =>
-              setStock(e.target.value)
-            }
-            required
-          />
-
-          <input
+ <input
             type="file"
             accept="image/*"
             onChange={(e) =>
@@ -193,6 +116,33 @@ export default function EditMedicineModal({
               )
             }
           />
+        <form onSubmit={handleSubmit}>
+         <Input label="Medicine Name">
+  <input
+    placeholder="Medicine Name"
+    value={name}
+    onChange={(e) => setName(e.target.value)}
+    required
+  />
+</Input>
+
+<Input label="Price">
+  <input
+    type="number"
+    placeholder="Price"
+    value={price}
+    onChange={(e) => setPrice(e.target.value)}
+    required
+  />
+</Input>
+
+<Input label="Description">
+  <textarea
+    placeholder="Description"
+    value={description}
+    onChange={(e) => setDescription(e.target.value)}
+  />
+</Input>
 
           <div className={scss.actions}>
             <button

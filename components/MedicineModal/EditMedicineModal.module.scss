@@ -100,24 +100,13 @@
   font-size: 26px;
   cursor: pointer;
 
-  &:hover {
-    background: #f0f0f0;
-  }
 }
 
-.price {
-  &::-webkit-outer-spin-button,
-  &::-webkit-inner-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
-  }
 
-  -moz-appearance: textfield;
-}
 
 .actions {
   display: flex;
-  justify-content: flex-end;
+  justify-content:space-between;
   gap: 12px;
   margin-top: 8px;
 
