@@ -99,7 +99,7 @@ export default function EditMedicineModal({
           ×
         </button>
 
-        <h2>Edit medicine</h2>
+        <h3>Edit medicine</h3>
 
         {product.image && (
           <img
