@@ -10,11 +10,16 @@
   display: flex;
   justify-content: center;
   align-items: center;
+
   width: 100%;
+  height: 220px;
+  padding: 16px 20px;
+
+  flex-shrink: 0;
+  box-sizing: border-box;
+
   border-radius: 20px;
-   flex-shrink: 0;
-   box-sizing: border-box;
-  border: 1.15px solid v.$border-green
+  border: 1.15px solid v.$border-green;
 }
 @media (min-width: 768px) {
   .imgCard {
